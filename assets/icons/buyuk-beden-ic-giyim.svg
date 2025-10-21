@@ -1,0 +1,9 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Geniş omuzlu, kıvrımlı gövde -->
+  <ellipse cx="16" cy="16" rx="8" ry="11" fill="#9a1b31" fill-opacity="0.18" stroke="#9a1b31" stroke-width="2"></ellipse>
+  <!-- Bel hattı -->
+  <ellipse cx="16" cy="22" rx="5.3" ry="3.5" fill="#9a1b31" fill-opacity="0.25"></ellipse>
+  <!-- Kıvrımlı yan çizgiler -->
+  <path d="M10 12 Q8 16, 10 22" stroke="#9a1b31" stroke-width="2" fill="none" stroke-linecap="round"></path>
+  <path d="M22 12 Q24 16, 22 22" stroke="#9a1b31" stroke-width="2" fill="none" stroke-linecap="round"></path>
+</svg>

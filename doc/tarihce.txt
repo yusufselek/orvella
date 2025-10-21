@@ -1,0 +1,587 @@
+v5.40
+
+- Hepsiburada sayfasından bot ile ürün bilgileri çekebilme desteği eklendi.
+- Trendyol sayfasından bot ile ürün bilgileri çekebilme desteği eklendi.
+- Ürün arama sonuçları sorgusu geliştirildi.
+- Trendyol mod altyapısı güncellendi.
+- Iyzico ile ödeme modülü yeni altyapıya göre güncellendi.
+- Yapay zeka ile ürün açıklama oluşturma desteği geliştirildi.
+- Dashboard ekranına yeni başlıklar eklendi.
+- Yurtdışında satış yapan siteler için paypal ile ödeme modülü güncellendi.
+- Ziraat Pay sanal pos ile ödeme altyapısı eklendi.
+- Önceki siparişlerim panelindeki iptal / iade kısmı güncellendi.
+- Google merchant XML çıktı desteği güncellendi.
+- Trendyol ürün yorumlarınızı sitenizde listeleme desteği eklendi.
+- Papara sanal pos ile ödeme altyapısı eklendi.
+- İlçelere ek olarak, mahalleler için de ek kargo fiyatı verebilme desteği eklendi.
+- Google API altyapısı kullanarak, km uzunluk hesabı ile kargo tutarı belirleyebilme desteği eklendi.
+- NetGSM SMS gönderim altyapısı güncellendi.
+- Pazaryerleri için stok koruma desteği eklendi.
+- Yeni premium şablon Macarone eklendi.
+- Yeni premium şablon Superzero eklendi.
+- Pluxee yemek kartı ile ödeme altyapısı eklendi.
+- Tamamlanan siparişleri, statik bir sayfaya yönlendirebilme desteği eklendi.
+- Yeni premium şablon Monarosa eklendi.
+- Yeni premium şablon Avazone eklendi.
+- İstatistikler paneline 3 yeni başlık eklendi.
+- Tami sanal pos altyapısı eklendi.
+- Sepet / ürün iade paneli güncellendi.
+- İletişim mesajlarını, kullanıcılar e-posta dışında kendi panellerinde de listeleyebilecek.
+- Rest API mod güncellendi.
+- Kullanıcı istatistikleri paneline yeni seçenekler eklendi.
+- PosFix sanal pos altyapısı eklendi.
+- ShopPHP ile entegre, yapay zeka müşteri destek robotu "Assist Flow" demo sürümü ile kullanıma sunuldu.
+- Parolapara sanal pos altyapısı eklendi.
+- Yeni kampanya senaryosu eklendi.
+- Promosyon çarkı modülüne, sonraki alışverişe puan kazandırabilme desteği eklendi.
+- Bankart (SI) yabancı sanal pos altyapısı eklendi.
+- Sadece cep telefonu numarası (SMS) ile siteye giriş yapabilme desteği eklendi.
+- Denizbank 3D sanal pos modülü, yeni altyapısı ile güncellendi.
+- Google Merchant XML servisi güncellendi.
+- Promosyon kodları paneli güncellendi.
+- Sipariş arama formu güncellendi.
+- N11 modül altyapısı, yeni N11 altyapısına göre ile güncellendi.
+- Akbank sanal pos altyapısı, yeni altyapı ile güncellendi.
+
+v5.30
+
+- Önceki siparişlerim liste tasarımı yenilendi.
+- Açık promosyon kodlarını listeleme ekranı eklendi.
+- Yurtdışından ödeme alan siteler için, Paypal site içerisinden kredi kartı bilgileri girişi ile ödeme alabilme desteği eklendi.
+- Toplu ürün işlemlerine, yeni başlıklar eklendi.
+- XML Çıktı Servislerine, Google için ürün yorumları servisi eklendi.
+- Toplu fiyat güncelleme paneline, fiyatları X katı ile yuvarlayabilme desteği eklendi.
+- Sistem Toplama Sihirbazı opsiyonel modüllere eklendi.
+- HepsiJet Kargo API entegrasyonu eklendi.
+- Garanti Bankası, Alışveriş Kredisi ile ödeyebilme desteği eklendi.
+- Girilen toplu indirimler için otomatik içerik sayfası oluşturma desteği eklendi.
+- Ücretsiz sepet kampanyası için, sepet tutarına ek olarak sepet ürün sayısı tanımlayabilme desteği eklendi.
+- AHLPay altyapısı ile ödeme desteği eklendi.
+- Entegra Bilişim ile API servisi üzerinden sipariş bilgileri entegrasyon desteği eklendi.
+- QNBPay altyapısı ile ödeme desteği eklendi.
+- Markaya özel, sepet asgari tutar tanımlayabilme desteği eklendi.
+- Çoklu dil modülüne, IP / ülke kontrolüne göre otomatik yönlendirme desteği eklendi.
+- Otomatik promosyon ürün ekleme desteğine, sepet toplamı filtresine ek olarak, sepet toplam ürün sayısı desteği eklendi.
+- Ürünlere özel "ücretsiz kapıda ödeme" promosyonu tanımlayabilme desteği eklendi.
+- Bayi gruplarına, her kategori ve/veya markaya ayrı özel indirim tanımlayabilme desteği eklendi.
+- Postman (Kargo) API entegrasyonu eklendi.
+- Google yorumlarını sitede listeleyebilme desteği eklendi.
+- Türkiye Finans Katılım ile alışveriş kredisi entegrasyon desteği eklendi.
+- Son kullanıcı ve bayilere farklı para birimleri ile fiyat girişi tanımlayabilme desteği eklendi.
+- Vallet ile sanal pos entegrasyon desteği eklendi.
+- Vepara ile sanal pos entegrasyon desteği eklendi.
+- Kullanıcı yönetimine, kullanıcıya ait aylık bazda ciro takibi eklendi.
+- Yeni premium şablon elite eklendi.
+- Kullanıcı sipariş listesini, Excel raporu olarak alabilme desteği eklendi.
+
+v5.20
+
+- TTMesaj.com ile SMS gönderim desteği eklendi.
+- Affilate modülüne, affilate kullanıcısına ek indirim tanımlayabilme desteği eklendi.
+- Hepsiburada API entegrasyonuna, benzersiz barkod gönderim desteği eklendi.
+- Affilate / Influencer modülüne her kategoriye ayrı komisyon oranı tanımlayabilme desteği eklendi.
+- Toplu webp dönüştürme desteğine, banner resimleri de eklendi.
+- Bayi gruplandırma seçimi, direkt kullanıcı yönetimine eklendi.
+- Yazılım satışı yapan siteler için Ürün Kodu Gönderim modülü eklendi.
+- Pazarama pazaryeri entegrasyonu eklendi.
+- AllesGo pazaryeri entegrasyonu eklendi.
+- Swedbank Pay ile ödeme altyapısı eklendi.
+- Sepette bulunan ürün sayısına göre indirim tanımlayabilme desteği eklendi.
+- Affilate / Influencer mod güncellemesi yapıldı.
+- Trendyol ve N11 pazaryeri entegrasyonuna, fatura gönderim desteği eklendi.
+- Weepay ile ödeme altyapısı eklendi.
+- Kullanıcılar panelinden, seçilen kullanıcı ile siteye giriş yapabilme desteği eklendi.
+- Resim boyutlandırma paneli geliştirildi.
+- Yönetim paneli, "Sipariş Arama Formu" güncellendi.
+- Her kargo firmasına farklı ücretsiz kargo limiti tanımlayabilme desteği eklendi.
+- Bayi giriş ekranı güncellendi.
+- Payfull ile ortak ödeme entegrasyonu eklendi.
+
+v5.10
+
+- Bayi gruplarını, site indirimlerinden muaf tutabilme desteği eklendi.
+- Iyzico ile alışveriş kredisi desteği eklendi.
+- PTT Akıllı Esnaf ile ödeme altyapısı eklendi.
+- Ak Öde Pos ile ödeme altyapısı eklendi.
+- ChatGPT API altyapısını kullanarak, otomatik ürün açıklaması oluşturabilme desteği eklendi.
+- Facebook ve Google Merchant XML servislerine, ayrı kargo fiyatı tanımlayabilme desteği eklendi.
+- Pazaryeri kategori eşleştirme ekranı güncellendi.
+- Hızlı Sipariş Oluşturma modülüne, mobil cihazlar ile barkod okutturup, ürün ekleyebilme desteği eklendi.
+- Otomatik kullanıcı gruplandırma paneline, "Gruplandırılmamış Üyeler" ve "Üye Olmayanlar" başlığı eklendi.
+- Ürün video gösterim ekranı yenilendi.
+- UTM kontrolü için sipariş ve kullanıcı istatistik paneli eklendi.
+- Ürün kombineleri ve kişisel ürün listelerine, ek açıklama girebilme desteği eklendi.
+- Çoklu dil modülüne, ana dil ve ana ülke desteği eklendi.
+- Payfull ile ödeme entegrasyonu eklendi.
+- Ürün detay ekranındaki, adet indirimi seçim ekranı güncellendi.
+- Sepet zaman aşımına ek olarak, öncesinde sepet hatırlatma e-posta gönderim desteği eklendi.
+- Sepet zaman aşımı istatistik paneli eklendi.
+- Loomis Kargo API Entegrasyonu eklendi.
+- Bir yıldan eski sepet verilerini, arşivleyebilme desteği eklendi.
+- Yurt dışından gönderilen ürünler için asgari sepet tutarı tanımlama desteği eklendi.
+- Ürünlere "Yurt Dışından Gönderilir" desteği eklendi.
+
+v5.05
+
+- Sendeo Kargo API Entegrasyonu eklendi.
+- Affilate modülüne, (Influencer) ürün listeleri oluşturabilme desteği eklendi.
+- Siteye giriş (login) için SMS kontrolü açabilme desteği eklendi.
+- Bayi gruplarına özel, peşin fiyatına taksit sayısı tanımlama desteği eklendi.
+- Kullanıcılar için ürün yorumlarına resim ekleyebilme desteği eklendi.
+- Ürün yorumlarına, yönetici tarafından yanıt ekleyebilme desteği eklendi.
+- NetGSM IYS (SMS / E-Posta) API Entegrasyon desteği eklendi.
+- Rest API servisine, yeni başlıklar eklendi.
+- Bolt Kargo API Entegrasyonu eklendi.
+- Ürün Abonelik Modülü (opsiyonel) eklendi.
+- Google Analytics 4, e-ticaret takip desteği eklendi.
+- Ürün kombinasyonları paneline, indirim oranı ve tutarı tanımlayabilme desteği eklendi.
+- Yönetim paneline SMS ile giriş yapabilme desteği eklendi.
+- Kategori promosyon desteği eklendi.
+- Ürün resimlerine ek olarak, kategori ve makale resimleri için de toplu olarak webp formatına dönüştürme desteği eklendi.
+- Kullanıcı listelerini (favorilerim, fiyatı düşünce haber ver, stoğa gelince haber ver) yönetim panelinden görüntüleyebilme desteği eklendi.
+- Sipariş ve kargo yazdırma çıktılarındaki barkod, EAN 128 tipinde güncellendi.
+- Ürüne seri olarak (ör : s/m/l/xl) sipariş zorunluluğu tanımlayabilme desteği eklendi.
+- Sipariş arama formuna yeni seçenekler eklendi.
+- Ürüne özel havale fiyatı tanımlayabilme desteği eklendi.
+- Ürün yorumlarındaki ad ve soyad için mask desteği eklendi.
+- Dashboard istatistikleri geliştirildi.
+- Ürün yönetimine, stok katsayı desteği eklendi.
+- 404 sayfa istatistikleri paneli eklendi.
+
+v5.00
+
+- Yardım sitesi yenilendi.
+- Panel tasarımı yenilendi.
+- Panel menü ağacı güncellendi.
+- Sepet tasarımı güncellendi.
+- Form tasarımları güncellendi. İkili ve üçlü sütun form seçim desteği eklendi.
+- Ödeme ekranları güncellendi.
+- Kullanıcı menüsü güncellendi.
+- Login ekranı tasarımı güncellendi.
+- Sipariş adres girişine mahalleler seçimi eklendi.
+- Banner yönetimi kolaylaştırıldı.
+- Kombine ürünler yönetimi yenilendi.
+- Paket ürünler yönetimi yenilendi.
+- Kargo firmalarına sıralama desteği eklendi.
+- İstatstikler yenilendi. İstatistiklere ek olarak excel çıktı raporları eklendi.
+- Tek kredi kartı ödeme ekranı ile, binary eşleştirmesi kullanarak birden fazla bankaya yönlendirebilme desteği eklendi.
+- Şablon ayarları paneli geliştirildi.
+- Dövize marj verebilme desteği eklendi.
+- Bayi gruplarına asgari sipariş tutarı belirleyebilme desteği eklendi.
+- Sipariş iptal kısmını açıp, kapatabilme desteği eklendi.
+- Çapraz promosyonlara, varyant seçim desteği eklendi.
+- Pazaryeri güncelleme cronları, direkt listelem üzerinden çağrabilme desteği eklendi.
+- Şablon içerisinde javascript kullanımı footer'a alındı. 
+- SEO altyapı güncellemeleri yapıldı.
+- Çoklu dil modülü güncellendi.
+- PC Toplama Sihirbazı güncellendi.
+- Ürün resimlerini toplu webp formatına çevirebilme desteği eklendi.
+- Ürün ve sipariş arama formu geliştirildi.
+- Watermark desteği geliştirildi.
+- PHP Thumb sürüm güncellemesi yapıldı.
+- Sipay custom form ile ödeme desteği eklendi.
+- Site alert ve modal ekranları güncellendi.
+- Bayi gruplarını, toplu indirimden muaf tutabilme desteği eklendi.
+- Sosyal medyada paylaşım amaçlı, özel ürün listeleri oluşturabilme desteği eklendi.
+- Şifreyi unuttum panel işleyişi güncellendi.
+- Yönetici / Ara Bayiler için "Hızlı Sipariş Oluşturma" modülü eklendi.
+- Hızlı arama (auto-complete) ekranı yenilendi.
+- Fiyatvar.com XML çıktı desteği eklendi.
+
+v4.99
+
+- XML Çıktı servislerine, bayi gruplarına bağlamadan direkt fiyat marjı ekleyebilme desteği eklendi.
+- Netahsilat sanal pos entegrasyonu eklendi.
+- Mollie sanal pos entegrasyonu eklendi.
+- Foriba (E-Arşiv) entegrasyonu eklendi.
+- Nebim v3 Muhasebe entegrasyonu eklendi.
+- Yeni premium şablon Grande eklendi.
+- Yeni premium şablon Lomami eklendi.
+- Vakıf Katılım Bankası 3D Sanal Pos entegrasyonu eklendi.
+- DIA muhasebe programı entegrasyonu eklendi.
+- Yeni premium şablon Petshop eklendi.
+- Rest API servisine, sepet fonksiyonları eklendi.
+- Yeni premium şablon Weberka eklendi.
+- FırsatBuFırsat XML servisi güncellendi.
+- Seçili ürünleri sadece belirli bayi gruplarına gösterebilme desteği eklendi.
+- Yeni premium şablon Pangolin eklendi.
+- Arena Paynet ödeme modülü güncellendi.
+- 1 SMS entegrasyonu eklendi.
+- Ürün veri alma modülüne, cep telefonu ile emoji ekleyebilme desteği eklendi.
+- Pinterest.com entegrasyon desteği eklendi.
+- UserInsider.com entegrasyon desteği eklendi.
+- Rest API servisine 2 yeni başlık eklendi.
+- Kargo çıktı (barkod) yazdırma ekranı güncellendi.
+- Ürün yönetim panelinden sosyal medyada paylaşım desteği eklendi.
+- Yeni premium şablon Rise eklendi.
+- Mobilya satış siteleri için, paket oluşturma modülü eklendi.
+- Perde satış siteleri için, perde hesaplama modülü eklendi.
+- Whatsapp destek hattı modülü eklendi.
+- Arama sonuçlarına, hızlı seçim daraltma listesi eklendi.
+- Kargo bölgelerine (Şehir/Ülke) farklı ücretsiz kargo limiti tanımlayabilme desteği eklendi.
+- Sadece ilk alışverişe özel %x indirim ve x TL üzeri ücretsiz kargo desteği eklendi.
+- İyzico taksit değerlerini otomatik güncelleme desteği eklendi.
+- Ürün istatistik paneline, filtreye göre ürün satış adet ve cirosunu Excel ile alabilme desteği eklendi.
+- Sodexo ile ödeme altyapısı eklendi.
+- Varyant ve filtreleri anlık olarak eşleştirebilme desteği eklendi.
+- İki ve üzeri ShopPHP sitesi arasında anlık stok paylaşımı desteği eklendi.
+- Google entegrasyon paneline "Data Layer" desteği eklendi.
+- Ürün paketlerini, ürünler ile otomatik olarak eşleştirilip, kategori ve arama içerisinde listeleme / pazar yerlerine gönderebilme desteği eklendi.
+- Yeni premium şablon Paradise eklendi.
+- SiPay ile ödeme desteği eklendi.
+- Yeni premium şablon Gaia eklendi.
+- Yeni premium şablon Perest eklendi.
+- Rakip fiyat analiz modülüne Trendyol desteği eklendi.
+- Kullanıcıların, önceki siparişlerin paneline sipariş detaylarını yazdırma desteği eklendi.
+- PTT Kargo API Entegrasyonu (Opsiyonel) eklendi.
+- Yapı Kredi Bankası, güncel sanal pos desteği eklendi.
+- Instagram Feed App. güncellendi.
+
+v4.95
+
+- Blog URL adresleri SEO için daha uygun olarak güncellendi.
+- Toplu sipariş durum güncelleme desteği eklendi.
+- Yurtiçi Kargo API entegrasyonu güncellendi.
+- UPS Kargo API entegrasyonu güncellendi.
+- EPTT Avm XML Servisi güncellendi.
+- Çiçeksepeti XML Servisi güncellendi.
+- Yeni Mobile Şablon Mobile v5 eklendi.
+- Setcard pos entegrasyonu eklendi.
+- Yeni Mobile Şablon Mobile v4 eklendi.
+- Lokasyon bazlı gönderim yapan market benzeri siteler için, lokasyona özel stok girebilme desteği eklendi.
+- Sipariş yorum e-posta içeriği, siparişteki ürünlere yorumlar olarak güncellendi.
+- Yeni premium şablon Pessoa eklendi.
+- Pazaryeri loglarını yönetim panelinden görüntüleyebilme desteği eklendi.
+- Ürün varyasyon başlığı seçim sayısındaki 2 limiti kaldırıldı.
+- Acron premium şablon güncellendi.
+- Her kullanıcı için tek seferlik benzersiz bir promosyon kodu oluşturabilme desteği eklendi.
+- Otomatik promosyon kodu gönderime, alışverişten X gün sonra gönderim yapabilme desteği eklendi.
+- Promosyon kodları için excel rapor desteği eklendi.
+- Yeni premium şablon Mergen eklendi.
+- ErpaPay sanal pos entegrasyon desteği eklendi.
+- GPay sanal pos entegrasyon desteği eklendi.
+- Promosyon çarkını, sipariş öncesinde de kullanıma sunabilme desteği eklendi.
+- Octet sanal pos entegrasyon desteği eklendi.
+- Yeni premium şablon Orion eklendi.
+- Ödemeleri yabancı kredi kartlarına kapatabilme desteği eklendi.
+- Bulut Tahsilat sanal pos entegrasyon desteği eklendi.
+- Kullanıcılar için özel not ekleyip, sipariş sırasında görüntüleyebilme desteği eklendi.
+- Yeni premium şablon Acron eklendi.
+- Bayi gruplarına özel asgari ve azami sipariş adet tanımlayabilme desteği eklendi.
+- Ürün yönetimine sınırsız ek içerik başlığı ekleyebilme desteği eklendi.
+- MAS GSM ile SMS entegrasyon desteği eklendi.
+- Authorize.net ile sanal pos ödeme altyapısı eklendi.
+- Payguru SMS ile ödeme altyapısı eklendi.
+- Wirecard sanal pos ve SMS ile ödeme altyapıları eklendi.
+- Yeni premium şablon Sepetio eklendi.
+- Çoklu dil modülüne, tarayıcı diline göre otomatik yönlendirme desteği eklendi.
+- Kuruş gösterimini (.00) kapatabilme desteği eklendi.
+- Yeni premium şablon Apsu eklendi.
+- XML entegrasyon güncelleme seçenekleri arttırıldı.
+- Alışverişsiz Tahsilat Modülü v2 yayınlandı.
+- FinansBank ödeme altyapısı güncellendi.
+- Yurtdışına satış yapan siteler için Paypal ödeme altyapısı güncellendi.
+- Yurtdışına satış yapan siteler için Payu Europe sanal pos altyapısı eklendi.
+- AlbarakaTürk yeni pos altyapısı eklendi.
+
+v4.90
+
+- Famous premium şablon güncellendi.
+- 5. Ürün resim boyutlandırma seçim desteği eklendi.
+- Rest API servisine 2 yeni başlık eklendi.
+- XStore premium şablon güncellendi.
+- Yeni premium şablon Modarico eklendi.
+- Rest API servisine 5 yeni başlık eklendi.
+- Ürün excel alma / yükleme bölümüne, varyasyon desteği eklendi.
+- Bayi grubuna özel excel ürün listesi alma desteği eklendi.
+- Trendyol API Entegrasyonu eklendi.
+- Akakçe XML servisine ürün varyantları desteği eklendi.
+- Finansbank yeni sanal pos altyapısı entegrasyonu tamamlandı.
+- Yurtiçi Kargo API entegrasyonu güncellendi.
+- Ürün fiyatlarındaki küsuratları toplu olarak yuvarlama desteği eklendi.
+- Ürünlere özel ekstra tab içeriği ekleyebilme desteği eklendi.
+- XML yükleme paneline yeni seçimler eklendi.
+- Ürün kopyalama desteğine, ürünlerin varyasyonları ile birlikte kopyalama desteği eklendi.
+- Trendyol için Excel Ürün Listesi desteği eklendi.
+- GittiGidiyor API modülüne, otomatik ödeme hatırlatma desteği eklendi.
+- Paraşüt entegrasyonuna e-fatura kesebilme desteği eklendi.
+- Kargo firmlarına (Kurye) kargo tutarından bağımsız ek ücret tanımlayabilme desteği eklendi.
+- Esnek Pos ödeme modülü eklendi.
+- Seçilen siparişleri toplu olarak yazdırabilme desteği eklendi.
+- GittiGidiyor API entegrasyonuna, her ürün varyasyonunu ayrı ürün olarak gönderebilme desteği eklendi.
+- Shopier altyapısı ile ödeme modülü eklendi.
+- Rest API servisine SMS gönderebilme desteği eklendi.
+- Yeni Premium Şablon Artemis eklendi.
+- Yeni Premium Şablon M-Shopping eklendi.
+- Mobil Premium Şablon Mobiles v3 eklendi.
+- Çoklu dil modülüne, her ülkeye ayrı ücretsiz kargo limiti tanımlayabilme desteği eklendi.
+- Yeni Premium Şablon Mercado eklendi.
+- Kitap siteleri için Bookshop Premium Şablon eklendi.
+- Site ayarlarına, resim boyutlandırma için crop tipi seçim desteği eklendi.
+- 4. Resim Boyutlandırma seçeneği olarak C-Image eklendi.
+- Splash reklam desteğine, HTML ile içerik girebilme desteği eklendi.
+
+v4.80
+
+- Sipariş arama formuna yeni filtreler eklendi.
+- Çoklu dosya yüklemeleri için panele "Dosya Yöneticisi" eklendi.
+- Yeni kanun uyarınca, belirli kategorilerde KDV sıfırlama desteği eklendi.
+- Kampanya tiplerine, sepet toplam tutarına göre otomatik ürün ekleme desteği eklendi. (ShopPHP Ürün Kampanyaları : 22)
+- Alternatif ödeme seçim ekranı güncellendi.
+- Artık üyeler için sipariş form ekranı yok. Mouse click ile direkt ödeme ekranına geçiş desteği eklendi.
+- Ürünlere (halı, perde vs.) en ve boy ölçüsüne göre fiyatlandırma modül desteği eklendi.
+- Multilang modülüne her dile farklı fiyat tanımlayabilme desteği eklendi.
+- Google Paneline, Tracking Conversion a ek olarak, "Google Track Purchases" desteği eklendi.
+- Çiçeksepeti.com için XML çıktı desteği eklendi.
+- Ürün varyasyon girişlerine, aynı kategorideki tüm ürünler ile eşleştirebilme desteği eklendi.
+- Ürün listleme şablonlarında, hızlı detay linki verebilme desteği eklendi. 
+- Kargo ücretleri paneline, çoklu para birimi desteği eklendi.
+- Paraşüt Muhasebe API Entegrasyonu eklendi.
+- Akakçe API Entegrasyonu eklendi.
+- Native mobile uygulamalar için manifest ayar dosyası eklendi.
+- Direkt ödeme linki oluşturabilme desteği eklendi.
+- MokaPos ile ödeme entegrasyonu eklendi.
+- Paytrek ile ödeme entegrasyonu eklendi.
+- Ürün kiralama modülü eklendi. 
+
+v4.70
+
+- PHP 7 desteği eklendi.
+- Rest API Servisi (opsiyonel) eklendi.
+- Shopica Premium Şablon eklendi.
+- Instagram feed ile sitedeki ürünleri eşleştirebilme (Instagram Shop Feed) desteği eklendi. 
+- Yüklenen resimleri online düzenleyebilmek için resim editörü eklendi.
+- Kullanıcılara, onaylı alışverişleri sonrası sunulabilecek "Promosyon Çarkı" desteği eklendi.
+- XStore Premium Şablon eklendi.
+- Google Rich Snippets için statik olarak ürün yorum sayısı ve puan değeri girebilme desteği eklendi.
+- Departman destekli ticket modülü eklendi. (Opsiyonel)
+- Varyasyon altyapısına ek olarak, ürünlere sınırsız seçenek desteği eklendi.
+- Excel kayıt / yükleme altyapısı yenilendi.
+- Kişisel 404 bulunamadı sayfa desteği eklendi.
+- Serenity Moda Premium Şablon eklendi. 
+- Gelen siparişler paneline, WhatsApp üzerinden mesaj gönderebilme desteği eklendi.
+- Türkiye Finans Bankası sanal pos modülü, yeni altyapıya göre güncellendi.
+- Aras ve MNG kargo API entegrasyon altyapıları güncellendi.
+- Üye girişi zorunluluğu olmadan, ürünlere yorum ekleyebilme desteği eklendi.
+- Shopx Premium Şablon eklendi.
+- Clickso Premium Şablon eklendi. 
+- Teslim edilen siparişlere, değerlendirme formu gönderim desteği eklendi.
+- Ürün paketlerini toplu olarak ayrı bir içerikte listeleme desteği eklendi.
+- Ürün ve kategori yönetimi çoklu tablara ayrıldı.
+
+v4.60
+
+- İzinli bayi gruplarında, kar marjlarını ekleyerek kişisel sipariş oluşturabilme desteği eklendi.
+- Ürüne özel "Peşin Fiyatına Taksit" desteği eklendi.
+- Ürün giriş ekranına, "Temel" ve "Detaylı" giriş seçim desteği eklendi.
+- Google reCaptcha v2 desteği eklendi.
+- Ürünlere otomatik GTIN tanımlama desteği eklendi.
+- ShopPHP Mobile Şablon v2 eklendi.
+- Blog yazıları için "Google Rich Snippets" desteği eklendi.
+- Ürün detay ekranına, "Telefonunuzu Bırakın, Sizi Arayalım" mod desteği eklendi.
+- Yönetici kullanıcısı yetkilendirme paneline, sipariş alt kategorilerine ayrı yetki verme desteği eklendi.
+- İstatistikler kısmına, pazar yerleri (N11,GittiGidiyor ve HepsiBurada) ciro desteği eklendi.
+- Sipariş detay yazdırma kısmına ek olarak, kargo barkod sayfası yazdırma desteği eklendi.
+- Vertigo Premium Şablon eklendi.
+- Çiçek siparişi alan siteler için, ürün detayından şehir, semt, tarih ve saat alabilme desteği eklendi.
+- Gönderilen SMS lerin takibi için, SMS Raporları paneli eklendi.
+- Gelen herhangi bir X URL adresini, otomatik Y URL adresine yönlendirebilme desteği eklendi.
+- Google Rich Snippets desteğine, Google arama sonuçlarında, site içi arama desteği eklendi.
+- Pazaryerleri entegrasyonlarına (N11,GittiGidiyor ve HepsiBurada), kar marjı ve fiyat farkına ek olarak, her ürün için ayrı fiyat tanımlayabilme desteği eklendi.
+- Google Customer Reviews desteği eklendi.
+- Rakip Fiyat Analizi mod (opsiyonel) eklendi.
+- Hazır ürün paketleri desteğine, paketteki her ürün için ayrı adet tanımlayabilme desteği eklendi.
+- Arena Paynet ödeme modülüne otomatik vade oranları güncelleme desteği eklendi.
+- Ürün detay ekranı için whatsapp sipariş button desteği eklendi.
+- Bir üründen X adet alana, Y adet ücretsiz desteği eklendi.
+- Otomatik promosyon kodu desteği eklendi. Ör : X TL üzeri siparişlerde otomatik %n indirim, veya X,Y,Z kategorilerinde / ürünlerinde en az X TL üzeri siparişlerde otomatik %n indirim.
+- Çoklu çapraz promosyon desteği eklendi. Ör : X üründen 3 adet, Y Üründen 2 adet alana Z üründen 2 adet %n indirimli veya hediye.
+- MCModa Premium Şablon eklendi.
+- Aras Kargo API entegrasyon desteğine, barkod bastırma desteği eklendi.
+- HepsiBurada API entegrasyon desteği eklendi.
+- XML çıktı servislerinine, cache desteği eklendi.
+- XML ile ürün varyasyon resimlerini çekebilme desteği eklendi.
+- Panelde ürün filtre seçimleri geliştirildi.
+- Modaca Premium Şablon eklendi.
+- Fatura yazdırma modülüne yeni makrolar eklendi.
+
+v4.50
+
+- Belirli saatler aralığında, kargo ücretsiz kampanya desteği eklendi.
+- N11 ve GG API ürün gönderim servisleri geliştirildi.
+- BirFatura.com için sipariş XML çıktı desteği eklendi.
+- HepsiBurada Excel çıktı desteği güncellendi.
+- Kurulumda, veri tabanı ext. için Mysql ve Mysqli arasında seçim desteği eklendi.
+- Site içerisindeki formları tekli veya iki sütun halinde gösterim desteği eklendi.
+- Sepet ekranına opsiyonel geri sayım sayaç desteği eklendi.
+- Sepet tasarımında güncellemeler yapıldı.
+- Twitter Cards desteği eklendi.
+- Sipariş sepet ekranı için, Kasa Önü Fırsatları desteği eklendi.
+- Albarakatürk Sanal Pos entegrasyonu eklendi.
+- Bannerları sadece belirli bayi gruplarına gösterebilme desteği eklendi.
+- N11 ürün gönderim servisleri geliştirildi.
+- E-PTT Avm XML servisi güncellendi.
+- Sürat Kargo API entegrasyon desteği genişletildi.
+- Ürün varyasyon resimlerini, direkt ürün panelinde yükleyebilme desteği eklendi.
+- Kaynak ürün resimlerini tekli veya toplu boyutlandırma desteği eklendi.
+- Iyzico için custom form ile ödeme desteği eklendi.
+- Paratika ile ödeme entegrasyonu eklendi.
+- Webticari Muahsebe-Ürün entegrasyonu eklendi.
+- Nida Telekom SMS Entegrasyon desteği eklendi.
+- Teknik işlemler paneline yeni başlıklar eklendi.
+- Ürün giriş ekranında, hızlı kategori, marka ve varyasyon tanımlama desteği eklendi.
+- Mora Store Premium Şablon eklendi.
+- Filtre sayısı yüksek siteler için, filtre yönetimine ajax desteği eklendi.
+- XML Servisleri (çıktıları) paneli geliştirildi.
+- Teknik işlemlere cron-job durum ekranı eklendi.
+- GittiGidiyor ve N11 API ent.
+- Markaron Premium Şablon eklendi.
+- Avaya Premium Şablon eklendi.
+- Facebook Pixel Code entegrasyon desteği eklendi.
+- Teknik işlemlerden, ürün varyasyonlarını filtreler ile eşleştirebilme desteği eklendi.
+- Ürün listeleme ekranlarından da varyasyon seçilebilmesi desteği eklendi..
+- G-Shop Premium Şablon eklendi.
+- W-Shop Premium Şablon eklendi.
+
+v4.40
+
+- Ürün varyasyon seçimlerine, varyasyon resmi ile seçebilme desteği eklendi.
+- Admitad.com/tr/ kampanya entegrasyon desteği eklendi.
+- Kullanıcılardan, aidat / fatura ödemesi talep eden siteler için, kullanıcı fatura giriş desteği eklendi.
+- PushCrew (Chorme / Android Notification) API desteği eklendi.
+- Biriken puan kullanımı için kullanıcıya seçim desteği eklendi.
+- Sipariş ciroları istatistiklerine, excel çıktı desteği eklendi.
+- Bayilere X TL e kadar, eksi bakiye kullandırabilme desteği eklendi.
+- Yurtiçi Kargo için sipariş XML ve Excel çıktı desteği eklendi.
+- Ürün listelemeleri üzerinden, checkbox ile karşılaştırabilme desteği eklendi.
+- Üye olmadan yapılan siparişlerde, otomatik üye oluşturabilme desteği eklendi.
+- Yurtdışına satın yapan siteler için zorunlu, "Cookie Onay Ekranı" desteği eklendi.
+- Farklı XML servislerinden gelen aynı ürünleri eşleştirebilme desteği eklendi.
+- Limit yetersizliği vs. gibi nedenlerle sonlanmayan siparişleri, panelden takip edebilme desteği eklendi.
+- Gönderilen SMS'lere otomatik ek bilgi ekleme desteği eklendi.
+- Karşılaştırma ekranını direkt URL ile çağırabilme desteği eklendi.
+- Karşılaştırma ekranına, filtreleri karşılaştırma eklendi.
+- Google XML servislerine, Image Map desteği eklendi.
+- Tescom SMS desteği eklendi.
+- Banka ve kargo yönetimine, dil seçimine göre gösterim desteği eklendi.
+- Yurtiçi Kargo Self-Servis Sipariş XML Çıktı desteği eklendi.
+- Ürün ekranına, stokta olmaması durumunda alternatif seçim formu eklendi.
+- Aras Kargo API entegrasyon altyapısı güncellendi.
+- Segment Bilgisayar üzerinden ödeme POS entegrasyon desteği eklendi.
+- Sanal pos üzerinden ilgili dile ait para birimi ile ödeyebilme desteği eklendi.
+- HepsiPay (HepsiBurada) ile ödeme entegrasyonu eklendi.
+- Affilate modülüne, kâra göre hesaplayabilme desteği eklendi.
+- Site arama altyapısı geliştirildi.
+- PayTR sanal pos entegrasyonu için, hızlı taksit gösterim ekranı desteği eklendi.
+- Arama sorgusu güncellendi.
+- Ürün listeleme sorguları güncellendi. Resmi ve stoğu olmayan ürünler varsayılan olarak sıralamada sona getirildi.
+
+v4.30
+
+- Seçilen dile göre, varsayılan para birimi desteği eklendi.
+- Kredi kartı ile ödemelerde, kredi kartı tahsilat makbuzu (PDF) desteği eklendi.
+- Seçili kargoları sadece belirli kullanıcı gruplarında listeleme desteği eklendi.
+- Ajax ile sepete ekleme desteği geliştirildi.
+- Ürün listeleme paneli geliştirildi.
+- Bayilerde, farklı fiyat ve indirim seçeneğini beraber kullanabilme desteği eklendi.
+- Site kullanıcılarına ve/veya yöneticilere IP ile giriş sınırlama desteği eklendi.
+- Cosmo Premium Şablon eklendi.
+- Site gezinme sonrası sunulan promosyon teklifine, üyelik zorunluluğu verebilme desteği eklendi.
+- Türkiye Finans Sanal Pos altyapısı güncellendi.
+- Gelen siparişler arama formu geliştirildi.
+- Promosyon kodunu, sadece belirli ürünlere tanımlayabilme desteği eklendi.
+- Muhasebe programları için siparişer ve kullanıcılar XML çıktı desteği eklendi.
+- Diğer yazılımlardan XML ile kullanıcı entegrasyon desteği (opsiyonel) eklendi.
+- Ürün varyasyonlarında, X ve Y varyasyon için ayrı fiyat farkı girişine ek olarak, X-Y beraber seçildiğinde farklı fiyat farkı tanımlama desteği eklendi.
+- Akakçe, güncel XML çıktı desteği eklendi.
+- Ürün ve Blog Yorumlarına ek olarak, Alışveriş Yorumları desteği eklendi.
+- İş Bankası, yeni sanal pos altyapısı (Innova) desteği eklendi.
+- Marka Promosyon desteği eklendi.
+- Billio Güvenilir Mağaza entegrasyon desteği eklendi.
+- Aqua Premium Şablon eklendi.
+- Toplu Fiyat Güncelleme paneline, yeni başlıklar eklendi.
+- InfoBip SMS Entegrasyonu eklendi.
+- AktifBank / NKolay entegrasyonu eklendi.
+- Criteo Analytics entegrasyon desteği eklendi.
+
+v4.20
+
+- Ürünler için "Promosyon Ürünüdür" seçim desteği eklendi. Ör : X-Y-Z ürünlerinden sepete, sadece bir tanesi eklenebilir.
+- Ürünler için asgari sepet tutarı eklendi. Ör : X ürünü, sepete eklenebilmesi için sepet toplamı asgari N olmalı.
+- Kategori gösterimine, ürün slider yerine vitrin slider ekleyebilme desteği eklendi.
+- Toplu ürün işlemleri paneline, yeni özellikler eklendi.
+- Sepet Kombine İndirim menüsü eklendi. Örnek : Giyim kategorisi altında, Polo marka X ürün alana, sepetteki en ucuz Y ürün %n indirimli veya bedava.
+- Kurecell SMS entegrasyonu desteği eklendi.
+- E-Click Premium şablon eklendi.
+- Google Merchant XML çıktı desteği geliştirildi. 
+- HepsiBurada için Excel çıktı desteği eklendi.
+- Ürün varyasyon stoklarını, toplu düzenleme paneli eklendi.
+- Multilang mod güncellemeleri yapıldı.
+- Teknik işlemler güncellendi.
+
+v4.10
+
+- Kredi kartı ile ödeme form tasarımları yenilendi.
+- Yuvarla.org entegrasyonu eklendi.
+- Royal Shop Premium şablon eklendi.
+- Unique Premium şablon eklendi.
+- Iyzico yeni ödeme altyapısı (v3) eklendi.
+- Kargo yönetimi, ülkeleri kapsayacak şekilde güncellendi.
+- Yurtdışına sipariş gönderen siteler için, ülke ve şehir veri tabanı eklendi. 
+- Site üzerinden Instagram Feed gösterim modülü eklendi.
+- TurkPOS ve PayTR ödeme altyapıları eklendi.
+- N11 API entegrasyon modülü, "Rest API" yerine "Web Service" ile güncellendi.
+- Arena Paynet ödeme modülü, firmaya ait yeni altyapı ile güncellendi.
+- Kapıda ödeme seçilen siparişlerde, SMS ile doğrulatabilme desteği eklendi.
+- Çoklu filtre seçimlerine checkbox'a ek olarak div box ile seçim desteği eklendi.
+- Filtre fiyat aralığı kısmı checkbox yerine mouse slide ile güncellendi.
+- Ürün filtrelerini, ürün varyasyonları ile birleştirebilme desteği eklendi.
+- Aras Kargo API durum desteğine, panelden kargo iletim desteği eklendi.
+- Sipariş detay ekranında barkod desteği eklendi.
+- Sipariş listeme ekranında direkt fatura ve detay yazdırabilme desteği eklendi.
+- Ürün detay ekranına, ürüne özel text veya dosya talep formu desteği eklendi.
+- Banka tanımlamalarında, test için otomatik sipariş oluşturma desteği eklendi.
+- MadMimi e-posta entegrasyonu eklendi.
+
+v4.00
+
+- Ürün detay ekranındaki formlara (geri bildirim, yorum, SSS) ajax ile sumbit desteği eklendi.
+- Google Rich Snippets desteği eklendi.
+- Ürün yönetim paneline, çoklu ürün arama paneli eklendi.
+- Panelden ürün (fiyat ve stok) ve sipariş (durum) güncellemeleri için kullanıcı / işlem log ekranı eklendi.
+- Sepet ön-detay ekranına, adet değiştirme ve ürün silme desteği eklendi.
+- Yazılım encode altyapısı, turkish'den UTF-8 olarak güncellendi.
+- Whatsapp SMS entegrasyonu eklendi.
+- Ürün zoom JS app, elevate zoom ile güncellendi.
+- Güncellemelerde veri tabanı sorguları otomatik hale getirildi. Artık güncellemelerde dosya kopyalama yeterli.
+- Sepet detay ekranına (ürün adet güncelleme, ürün silme ...) ajax ile güncelleme desteği eklendi.
+- Login ekran tasarımı yenilendi.
+- Sosyal medya yönetim paneli geliştirildi.
+- Şalter kapalı ekranı için, geri sayım destekli yeni tasarım eklendi.
+- Ödeme tipi seçimlerine, tek sayfada ödeme tamamlama desteği eklendi.
+- Sipariş detayları yazdırma ekranı yenilendi.
+- Yönetim paneline Firma Detayları başlığı eklendi.
+- SEO URL seçimlerine, ürün, kategori ve/veya markaID bulunmayan, sadece adı içeren 4.seçim tipi eklendi.
+- Ürün varyasyon resimleri paneli geliştirildi.
+- Kliksa XML çıktı desteği eklendi.
+- Ürün varyasyon giriş paneli yenilendi. İkili varyasyonlar için, X-Y kombinasyonlarına ayrı stok kodu ve stok tanımlayabilme desteği eklendi.
+- Banner yönetimine, banner'ın sadece belirli kategorilerde gösterilebilmesi desteği eklendi.
+- XML entegrasyon paneline, bire bir kategori eşleştirme desteği eklendi.
+- Facebook Modülüne, Facebook Page'i, ilk açılışta pop-up ile like ettirme ekranı eklendi.
+- Dashboard ekranına site aktivitesi başlığı eklendi.
+- Dashboard ekranındaki hızlı istatistikler içeriği arttırıldı.
+- Dashboard ekranına, son gelen siparişler tab menü eklendi.
+- XML entegrasyon paneline, gelen kategorileri filtrelemek için, Tree View desteği eklendi.
+- Yönetim paneli, şablon editörüne Code Mirror desteği eklendi.
+- Anlık kullanıcı takibi ekranı detaylandırıldı.
+- Yönetim paneli, Dashboard ekranı yenilendi.
+- XML Entegrasyon, kar marjı desteği güncellendi.
+- Bank Asya 3D Sanal Pos ile ödeme altyapısı eklendi.
+- KVK 3D Sanal Pos ile ödeme altyapısı eklendi.
+- Yönetim paneli yeniden tasarlandı.
+- Kullanıcı gruplarına tanımlanan indirimi, belirli kategori, marka veya ürünler ile sınırlama desteği eklendi.
+- BillPro ile ödeme altyapısı eklendi.
+- Multiple Filtre Seçimleri URL'e eklenerek, URL SEO desteği güçlendirildi.
+- Sanalpazar XML servisi güncellendi.
+- E-Shopy Premium şablon eklendi.
+- İçerik yönetimi paneline, resim galeri (lightbox2) modülü eklendi.

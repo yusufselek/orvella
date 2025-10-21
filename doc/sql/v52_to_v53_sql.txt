@@ -1,0 +1,1 @@
+UPDATE `siteConfig` SET `version` = '5.3' WHERE `siteConfig`.`ID` =1;

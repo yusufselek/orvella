@@ -1,0 +1,9 @@
+UPDATE `siteConfig` SET `version` = '5.05' WHERE `siteConfig`.`ID` =1;
+INSERT INTO adminmenu VALUES(null,'80','404 Bulunamayan Sayfalar','','stats.php&type=404e','1','77','');
+ALTER TABLE `urun` ADD INDEX(`name`);
+delete from adminmenu where Dosya like 'kampanyaBannerAyarlari.php';
+UPDATE `config` SET `cvalue` = '{%kategori_metaDescription%} {%KATEGORI_ADI%} {%MARKA_ADI%} ürünleri' WHERE `config`.`ID` = 214;
+delete from cache;
+ALTER TABLE `cache` CHANGE `result` `result` MEDIUMTEXT CHARACTER SET utf8 COLLATE utf8_turkish_ci NOT NULL;
+INSERT INTO `adminmenu` (`ID`, `parentID`, `Adi`, `Icon`, `Dosya`, `Aktif`, `Sira`, `SiteTipi`) VALUES (NULL, '264', 'Kategori Promosyon', '', 'kategoriPromosyon.php', '1', '40', '');
+UPDATE `sablonEmail` SET `body` = 'Sitenizde yeni bir sipariş talebi var. <br /><br />Sepet Bilgileri :\r\n<img width=\"560\" height=\"3\" src=\"{%siteAdresiFull%}templates/system/email/hr.gif\">\r\n{%sepet%} \r\n<img width=\"560\" height=\"3\" src=\"{%siteAdresiFull%}templates/system/email/hr.gif\">\r\n<br /><br />\r\n\r\n<div style=\"background:#f4f4f4; padding:10px; font-family: Arial, Tahoma;font-size: 14px\"><div style=\"background:#fff; border-radius:5px; padding:10px;\">\r\n<h3>Sipariş Özeti - ( {%randStr%} ):</h3><br />\r\nÖdeme Tipi : <strong>{%odemeTipi%}</strong>\r\n<br/><br/>\r\n{%name%} {%lastname%} - ({%email%})<br />\r\n{%address%} {%sehir1%} / {%semt1%}<br/>\r\n{%ceptel%} {%istel%} {%evtel%}\r\n<hr/>\r\n{%firmaUnvani%}<br />\r\n{%address2%} {%sehir2%} {%semt2%}<br/>\r\n</div></div>\r\n<br /><br />\r\nSipariş detaylarına bakmak için <a href=\"{%siteAdresiFull%}/secure/s.php?f=gelenSiparisler.php&y=d&siparisID={%randStr%}\">burayı tıklayın</a>.' WHERE `sablonEmail`.`ID` = 16;

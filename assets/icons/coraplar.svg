@@ -1,0 +1,6 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sol çorap -->
+  <path d="M11 8 Q13 18 10 23 Q9 25 13 25 Q16 25 15 21" fill="#9a1b31" fill-opacity="0.18" stroke="#9a1b31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+  <!-- Sağ çorap -->
+  <path d="M21 8 Q23 18 20 23 Q19 25 23 25 Q26 25 25 21" fill="#9a1b31" fill-opacity="0.18" stroke="#9a1b31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
